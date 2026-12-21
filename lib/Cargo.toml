@@ -32,9 +32,9 @@ default-features = false
 features = ["derive", "rc"]
 
 [dependencies.zbus]
-version = "5"
+version = "6"
 default-features = false
-features = ["tokio"]
+features = ["proxy", "tokio"]
 
 [package.metadata.docs.rs]
 all-features = true
